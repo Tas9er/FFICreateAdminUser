@@ -6,10 +6,7 @@
 
 ***执行失败的一定要多试几次！！！***
 
-#### 0x00.File SHA256 Hash
 
-SHA256 的 FFICreateAdminUser.exe 哈希:
-3d4fed81b272613f9b1559ed0da6db8573b1a84805c1c31a7471e887daba7d96
 
 #### 0x01.Obfuscate Exec
 
@@ -51,10 +48,10 @@ SHA256 的 FFICreateAdminUser.exe 哈希:
 
 ![06](images/06.png)
 
-#### 0x03.Other Explanatory
+#### 0x03.Update Logs
 
-**A.概率性添加失败，提醒失败的话重新试几次就行了，没成功一定要多试几次，无所吊谓**
+| #    | Logs                                             | Time       |
+| ---- | ------------------------------------------------ | ---------- |
+| 1    | 开发实现相关bypass                               | 2024.10.12 |
+| 2    | 修复Bug，Fix@[3had0w](https://github.com/3had0w) | 2026.05.21 |
 
-**B.检测样本库截止2024.12.10**
-
-**C.风里雨里，裕华路高速路口等你，没毛病！**
